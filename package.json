@@ -1,0 +1,99 @@
+{
+  "name": "zhiaiwan-utils",
+  "version": "1.0.0",
+  "description": "现代前端与 Node.js 通用工具函数库",
+  "license": "MIT",
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/types/index.d.ts",
+  "browser": "dist/umd/zhiaiwan-utils.min.js",
+  "unpkg": "dist/umd/zhiaiwan-utils.min.js",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "require": "./dist/cjs/index.js",
+      "import": "./dist/esm/index.js"
+    },
+    "./array": {
+      "types": "./dist/types/array/index.d.ts",
+      "require": "./dist/cjs/array/index.js",
+      "import": "./dist/esm/array/index.js"
+    },
+    "./object": {
+      "types": "./dist/types/object/index.d.ts",
+      "require": "./dist/cjs/object/index.js",
+      "import": "./dist/esm/object/index.js"
+    },
+    "./string": {
+      "types": "./dist/types/string/index.d.ts",
+      "require": "./dist/cjs/string/index.js",
+      "import": "./dist/esm/string/index.js"
+    },
+    "./convert": {
+      "types": "./dist/types/convert/index.d.ts",
+      "require": "./dist/cjs/convert/index.js",
+      "import": "./dist/esm/convert/index.js"
+    },
+    "./tree": {
+      "types": "./dist/types/tree/index.d.ts",
+      "require": "./dist/cjs/tree/index.js",
+      "import": "./dist/esm/tree/index.js"
+    },
+    "./util": {
+      "types": "./dist/types/util/index.d.ts",
+      "require": "./dist/cjs/util/index.js",
+      "import": "./dist/esm/util/index.js"
+    },
+    "./verify": {
+      "types": "./dist/types/verify/index.d.ts",
+      "require": "./dist/cjs/verify/index.js",
+      "import": "./dist/esm/verify/index.js"
+    },
+    "./function": {
+      "types": "./dist/types/function/index.d.ts",
+      "require": "./dist/cjs/function/index.js",
+      "import": "./dist/esm/function/index.js"
+    },
+    "./color": {
+      "types": "./dist/types/color/index.d.ts",
+      "require": "./dist/cjs/color/index.js",
+      "import": "./dist/esm/color/index.js"
+    },
+    "./_internal": null,
+    "./_internal/*": null,
+    "./*": {
+      "types": "./dist/types/*/index.d.ts",
+      "require": "./dist/cjs/*/index.js",
+      "import": "./dist/esm/*/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "bench": "tsx benchmark/run.ts",
+    "lint": "eslint src --ext .ts"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  },
+  "keywords": [
+    "utils",
+    "lodash",
+    "typescript",
+    "tree-shaking"
+  ]
+}

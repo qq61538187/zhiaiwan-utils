@@ -1,0 +1,30 @@
+# 源码与测试（npm 包仅发布 dist/）
+src/
+test/
+benchmark/
+scripts/
+
+# 配置文件
+tsconfig*.json
+jest.config.js
+
+# 开发与 CI
+.github/
+.vscode/
+.turbo/
+coverage/
+
+# 依赖与缓存
+node_modules/
+*.tsbuildinfo
+.eslintcache
+
+# 日志与环境
+*.log
+.env
+.env.*
+
+# Git 与 IDE
+.git/
+.gitignore
+.DS_Store
